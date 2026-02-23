@@ -1,0 +1,3 @@
+--find-links ./wheels
+requests == 2.31.0
+QuantLib >= 1.25
